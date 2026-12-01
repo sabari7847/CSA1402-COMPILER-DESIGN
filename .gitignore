@@ -1,0 +1,10 @@
+private/
+__pycache__/
+*.pyc
+compiler/target/
+lexer/build/
+lexer/scanner
+lexer/scanner.exe
+*.tmp
+.env
+
